@@ -17,6 +17,6 @@ On détermine le facteur d’activité (FA) :
 
 On a ensuite les besoins initiaux exprimés en calories : TDEE (Total Daily Energy Expenditure) = MB × FA
 
-# **Prose en compte du type d'entraînement**
+# **Prise en compte du type d'entraînement**
 
 
