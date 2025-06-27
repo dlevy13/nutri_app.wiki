@@ -1,5 +1,7 @@
 **# Welcome to the nutri_app wiki!**
 
+
+
 principe de l'appli : contrôler les besoins alimentaires de sportifs en calories, protéines, lipides et glucides. Selon le type d'entraînement, les besoins varies. Les besoins initiaux sont calculés en fonction quelques critères puis varient chaque jour selon la phase d'entraînement.
 
 L'utilisateur renseigne les aliments consommés à chaque repas, l'appli récupère la composition en macro-nutriments pour faire ensuite les calculs. L'appli s'appuie 
