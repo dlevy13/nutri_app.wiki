@@ -1,4 +1,4 @@
 - [ ] IA analyse  - semaine :  Pb sur envoi des données - jour : totaux faux
-- [ ] sécuriser info
+- [X] sécuriser info
 - [ ] fluidité appli
 - [ ] restructuration
