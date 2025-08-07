@@ -1,4 +1,5 @@
-- [ ] IA analyse  - semaine :  Pb sur envoi des données - jour : totaux faux
+- [ ] IA analyse  - semaine :  Pb sur envoi des données - jour : totaux faux -< faire une page synthèse hebdo, enregistrer num de semaine
 - [X] sécuriser info
 - [ ] fluidité appli
 - [ ] restructuration
+- [ ] info strava sur profil (cf Garmin)
