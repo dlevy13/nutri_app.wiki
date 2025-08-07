@@ -3,3 +3,4 @@
 - [ ] fluidité appli
 - [ ] restructuration
 - [ ] info strava sur profil (cf Garmin)
+- [ ] IA Le Chat Mistral
