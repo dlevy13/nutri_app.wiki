@@ -2,5 +2,5 @@
 - [X] sécuriser info
 - [ ] fluidité appli
 - [ ] restructuration
-- [ ] info strava sur profil (cf Garmin)
+- [X] info strava sur profil (cf Garmin)
 - [ ] IA Le Chat Mistral
