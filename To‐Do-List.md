@@ -1,4 +1,4 @@
-- [ ] IA analyse  - semaine :  Pb sur envoi des données - jour : totaux faux -< faire une page synthèse hebdo, enregistrer num de semaine
+- [X] IA analyse  - semaine :  Pb sur envoi des données - jour : totaux faux -< faire une page synthèse hebdo, enregistrer num de semaine
 - [X] sécuriser info
 - [X] fluidité appli
 - [X] restructuration
