@@ -4,3 +4,4 @@
 - [X] restructuration
 - [X] info strava sur profil (cf Garmin)
 - [X] IA Le Chat Mistral
+_ [ ] aliments avec 0 Kcal
