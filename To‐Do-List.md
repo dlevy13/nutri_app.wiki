@@ -1,2 +1,2 @@
-- [ ] recopier repas de la veille
-- [ ] repas type (mon petit déj rapide)
+- [ ] type de repas activité quand post effort
+- [ ] si strava repas disparait
