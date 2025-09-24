@@ -1,3 +1,1 @@
-- [ ] type de repas activité quand post effort
-- [ ] si strava repas disparait
 - [ ] API fastsecret
